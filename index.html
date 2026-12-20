@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI for Kids — Free Live Seminar | AI with Deshan &amp; Theekshana</title>
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Neural Canvas & Confetti Canvas -->
+  <canvas id="bg-canvas"></canvas>
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Top Brand Chrome -->
+  <header class="deck-topbar">
+    <a class="brand-pill" href="https://aiforkids.lk" target="_blank" rel="noopener" style="text-decoration:none;">
+      <img src="assets/brand/logo-dark.png" alt="AI with Deshan and Theekshana" />
+      <span class="site-badge">aiforkids.lk</span>
+    </a>
+    <div class="topbar-right">
+      <div class="act-pill"><span class="act-dot"></span><span id="act-label">Pre-Seminar Cover · LIVE</span></div>
+      <button id="btn-notes" class="chrome-btn" title="Presenter Script Teleprompter (N)">📝</button>
+      <button id="btn-grid" class="chrome-btn" title="All Slides Grid (G)">⊞</button>
+      <button id="btn-mute" class="chrome-btn" title="Toggle Sound Effects (M)">🔊</button>
+      <button id="btn-print" class="chrome-btn" title="Export PDF / Print">🖨️</button>
+      <button id="btn-fs" class="chrome-btn" title="Fullscreen (F)">⛶</button>
+    </div>
+  </header>
+
+  <!-- Main 17-Slide Cinematic Stage -->
+  <main class="deck-stage">
+
+    <!-- ================================================================
+         SLIDE 0: CINEMATIC HERO COVER (Vaibhav-Inspired × AI for Kids)
+         ================================================================ -->
+    <section class="slide theme-cosmic active" data-slide="0">
+      <div class="slide-inner">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <span class="eyebrow eyebrow-teal anim-up">⚡ FREE LIVE SEMINAR · GRADES 6 – 9 · EN + සිංහල</span>
+            <h1 class="hero-h1 anim-up d1">
+              AI <span class="grad-text">Superpowers</span><br />
+              for Sri Lankan Kids
+            </h1>
+            <p class="hero-sinhala anim-up d2">
+              කිසිම stress එකක් නැතුව, ආසාවෙන් AI ඉගෙන ගෙන<br />
+              <strong style="color:#FFE08A;">අනාගත ලෝකය ජයගන්නා පරපුරක්</strong> බිහි කරමු!
+            </p>
+            <div class="hero-meta-row anim-up d3">
+              <div class="meta-chip">📅 New Batch: <strong style="color:#73FFF9;">ජනවාරි 6</strong></div>
+              <div class="meta-chip">🕢 <strong style="color:#FFE08A;">රෑ 7:30 – 9:30</strong></div>
+              <div class="meta-chip">🌐 <strong>aiforkids.lk</strong></div>
+            </div>
+            <div class="floating-tools-bar anim-up d4">
+              <span class="tool-tag">✨ Live AI Games</span>
+              <span class="tool-tag">🧠 Prompt Pro Formula</span>
+              <span class="tool-tag">📘 Printed A4 Books</span>
+              <span class="tool-tag">🛡️ 100% Parent Safe</span>
+              <span class="tool-tag">🎁 Mystery Surprise Inside</span>
+            </div>
+            <div class="anim-up d5" style="margin-top:8px;display:flex;gap:12px;align-items:center;">
+              <button class="btn-gold" onclick="goToSlide(1)">🚀 Seminar එක පටන් ගමු →</button>
+              <span style="font-size:12px;opacity:0.7;">Press <strong>→</strong> or <strong>F</strong> for Fullscreen</span>
+            </div>
+          </div>
+
+          <div class="hero-right anim-up d2">
+            <div class="orbital-stage">
+              <div class="orbit-ring r1"></div>
+              <div class="orbit-ring r2"></div>
+              <div class="orbit-ring r3"></div>
+              <div class="hero-duo-cards">
+                <div class="hero-portrait-card">
+                  <img src="assets/generated/deshan_cinematic_hero.jpg" alt="Deshan Wijayasundara" />
+                  <div class="hero-portrait-label">
+                    <strong>Deshan Wijayasundara</strong>
+                    <span>Software Engineer · AI Mentor</span>
+                  </div>
+                </div>
+                <div class="hero-portrait-card">
+                  <img src="assets/generated/theekshana_cinematic_hero.jpg" alt="Theekshana Dunukara" />
+                  <div class="hero-portrait-label">
+                    <strong>Theekshana Dunukara</strong>
+                    <span>Software Engineer · AI Mentor</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 1 (0:00): INTERACTIVE GAME 1 — "AI ද? ඇත්තද? CHALLENGE"
+         ================================================================ -->
+    <section class="slide theme-cosmic" data-slide="1">
+      <div class="slide-inner">
+        <div class="slide-header-bar anim-up">
+          <div>
+            <span class="eyebrow eyebrow-gold">🎮 GAME 1 · WAKE-UP SHOCK (0:00)</span>
+            <h2 class="slide-title" style="margin-top:6px;">"AI ද? ඇත්තද?" <span class="grad-text">Challenge!</span></h2>
+            <p class="slide-subtitle" id="g1-round-label" style="color:#9FF5F2;font-weight:700;">Round 1 · සීගිරිය (Sigiriya Rock)</p>
+          </div>
+          <div class="game1-controls">
+            <div class="round-tabs">
+              <button class="round-tab active" onclick="setGame1Round(0)">Round 1</button>
+              <button class="round-tab" onclick="setGame1Round(1)">Round 2</button>
+            </div>
+            <button id="g1-timer" class="timer-pill" onclick="startGame1Timer()">⏱ 10s</button>
+            <button class="btn-gold" onclick="revealGame1()">✨ Reveal Answer</button>
+          </div>
+        </div>
+
+        <div class="game1-grid anim-up d1">
+          <div class="photo-card" id="g1-card-A" data-side="A" onclick="revealGame1()">
+            <div class="photo-letter">A</div>
+            <img src="assets/game1/round1_ai.jpg" alt="Photo A" />
+            <div class="reveal-stamp">
+              <div class="stamp-badge stamp-ai">🤖 AI GENERATED!</div>
+              <div class="stamp-note"></div>
+            </div>
+          </div>
+          <div class="photo-card" id="g1-card-B" data-side="B" onclick="revealGame1()">
+            <div class="photo-letter">B</div>
+            <img src="assets/game1/round1_real.jpg" alt="Photo B" />
+            <div class="reveal-stamp">
+              <div class="stamp-badge stamp-real">📸 REAL PHOTO ✓</div>
+              <div class="stamp-note"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="game1-footer anim-up d2">
+          <div style="font-size:14.5px;font-weight:700;">
+            💬 <span style="color:#FFE08A;">Chat එකේ දැන්ම type කරන්න:</span> AI එකෙන් හදපු පින්තූරය <strong>A</strong> ද? <strong>B</strong> ද?
+          </div>
+          <button class="btn-ghost" onclick="setGame1Round(g1Round === 0 ? 1 : 0)">Next Round ↻</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 2 (0:03): 60-SECOND SUPERHERO DEMO (KIDS HOOK)
+         ================================================================ -->
+    <section class="slide theme-vibrant" data-slide="2">
+      <div class="slide-inner">
+        <div class="slide-header-bar anim-up">
+          <div>
+            <span class="eyebrow eyebrow-teal">⚡ LIVE KIDS HOOK (0:03)</span>
+            <h2 class="slide-title" style="margin-top:6px;">තත්පර 60න් <span class="grad-text">Superhero Demo!</span></h2>
+            <p class="slide-subtitle">ළමයි, chat එකේ ඔයාගේ <strong>නමයි</strong> කැමතිම <strong>Topic එකයි</strong> දාන්න — දැන්ම Live හදලා පෙන්නමු!</p>
+          </div>
+        </div>
+
+        <div class="demo60-grid anim-up d1">
+          <div class="glass-panel">
+            <label style="font-size:12px;font-weight:800;letter-spacing:0.06em;color:#9FF5F2;text-transform:uppercase;">1. Student's Name (Chat එකෙන් ළමයෙක්ගේ නම):</label>
+            <input id="kid-name-input" class="fancy-input" type="text" value="Kavindu" placeholder="Type student name..." style="margin-top:6px;" />
+
+            <div style="margin-top:14px;font-size:12px;font-weight:800;letter-spacing:0.06em;color:#FFE08A;text-transform:uppercase;">2. Pick Favourite Topic:</div>
+            <div class="topic-chips">
+              <button class="topic-chip active" data-topic="Cricket">🏏 Cricket</button>
+              <button class="topic-chip" data-topic="Space">🚀 Space</button>
+              <button class="topic-chip" data-topic="Robotics">🤖 Robotics</button>
+              <button class="topic-chip" data-topic="Gaming">🎮 Gaming</button>
+            </div>
+
+            <div style="font-size:12px;font-weight:800;color:#E2D1FF;">3. Ready-to-Run Live AI Prompt:</div>
+            <div id="demo60-prompt-text" class="live-prompt-box"></div>
+            <div style="margin-top:12px;display:flex;gap:10px;">
+              <button class="btn-primary" onclick="copyText(document.getElementById('demo60-prompt-text').textContent, 'Live Prompt Copied! Paste in Gemini/ChatGPT')">📋 Copy Live Prompt</button>
+              <button class="btn-gold" onclick="startDemo60Timer()">⏱ Start 60s Clock</button>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;justify-content:space-between;gap:12px;">
+            <div class="big-clock-wrap">
+              <div>
+                <div style="font-size:12px;font-weight:800;letter-spacing:0.08em;color:#9FF5F2;">LIVE CHALLENGE TIMER</div>
+                <div style="font-size:13.5px;opacity:0.9;">පේළි 4ක Superhero කතාව + ප්‍රශ්න 3ක Quiz එක!</div>
+              </div>
+              <div id="demo60-clock" class="big-clock">00:60</div>
+            </div>
+
+            <div class="story-preview-box">
+              <h4 id="demo60-story-title">⚡ Instant Preview</h4>
+              <p id="demo60-story-body"></p>
+              <div id="demo60-quiz-list" class="mini-quiz-list"></div>
+            </div>
+
+            <div style="padding:11px 16px;border-radius:16px;background:rgba(255,183,3,0.16);border:1px solid rgba(255,183,3,0.45);font-size:13.5px;font-weight:700;color:#FFE58F;">
+              🦸‍♂️ "පන්තියේ අනිත් යාළුවෝ තාම මේවා දන්නේ නැති වෙලාවක ඔයාට විතරක් තත්පර 60න් මේවා හදන්න පුළුවන් නම්..."
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 3 (0:05): WHO WE ARE + 3 OPEN LOOPS
+         ================================================================ -->
+    <section class="slide theme-cosmic" data-slide="3">
+      <div class="slide-inner">
+        <div class="slide-header-bar anim-up" style="margin-bottom:8px;">
+          <div>
+            <span class="eyebrow eyebrow-purple">👋 MEET YOUR MENTORS (0:05)</span>
+            <h2 class="slide-title" style="margin-top:6px;">අපි කවුද? <span class="grad-text">AI with Deshan &amp; Theekshana</span></h2>
+          </div>
+          <div style="padding:8px 16px;border-radius:14px;background:rgba(255,255,255,0.95);">
+            <img src="assets/brand/logo-dark.png" alt="Logo" style="height:34px;display:block;" />
+          </div>
+        </div>
+
+        <div class="mentors-grid anim-up d1">
+          <div class="mentor-card">
+            <img src="assets/generated/deshan_cinematic_hero.jpg" alt="Deshan Wijayasundara" />
+            <div>
+              <h3>Deshan Wijayasundara</h3>
+              <span class="mentor-role">💻 Software Engineer · Daily AI Builder</span>
+              <p class="mentor-bio">ලංකාවේ දරුවන්ට සිංහලෙනුත් English වලිනුත් කිසිම stress එකක්, pressure එකක් නැතුව ආසාවෙන් AI උගන්වලා අනාගතේ ජයගන්න පාර හදනවා.</p>
+            </div>
+          </div>
+          <div class="mentor-card teal">
+            <img src="assets/generated/theekshana_cinematic_hero.jpg" alt="Theekshana Dunukara" />
+            <div>
+              <h3>Theekshana Dunukara</h3>
+              <span class="mentor-role">⚡ Software Engineer · Daily AI Builder</span>
+              <p class="mentor-bio">සැබෑ Tech Industry එකේ හැමදාම AI එක්ක වැඩ කරන Software Engineers ලා විදිහට, ප්‍රායෝගික අනාගත skills ළමයින්ට සරලවම කියලා දෙනවා.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="anim-up d2" style="margin-bottom:8px;font-size:13px;font-weight:800;letter-spacing:0.06em;color:#FFE08A;text-transform:uppercase;">
+          🔒 අන්තිම වෙනකම් ඉන්න — අද ඔයාලට ලැබෙන විශේෂ දේවල් 3ක්:
+        </div>
+        <div class="open-loops-row anim-up d3">
+          <div class="loop-card">
+            <div class="loop-icon">🧪</div>
+            <div>
+              <strong>1. Free AI Magic Formula</strong>
+              <span>පන්තියේ ඕනෙම වැඩකට පාවිච්චි කරන Super Prompt රහස් සූත්‍රය නොමිලේ!</span>
+            </div>
+          </div>
+          <div class="loop-card">
+            <div class="loop-icon">🔥</div>
+            <div>
+              <strong>2. Today-Only Special Offer</strong>
+              <span>අද මේ Live Seminar එකට ආපු අම්මලා තාත්තලාට විතරක් තියෙන විශේෂ වාසිය!</span>
+            </div>
+          </div>
+          <div class="loop-card">
+            <div class="loop-icon">🎁</div>
+            <div>
+              <strong>3. Secret Mystery Surprise!</strong>
+              <span>ළමයින්ට ඉස්කෝලේ යාළුවෝ ඉස්සරහා Superhero කෙනෙක් වගේ කැපිලා පේන තෑග්ග!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 4 (0:07): 1995 vs 2026 — HISTORY REPEATS
+         ================================================================ -->
+    <section class="slide theme-cosmic" data-slide="4">
+      <div class="slide-inner">
+        <div class="anim-up">
+          <span class="eyebrow eyebrow-gold">⏳ ACT 2 · THE HARD TRUTH (0:07)</span>
+          <h2 class="slide-title" style="margin-top:6px;">1995 vs 2026 — <span class="grad-text">ඉතිහාසය ආපහු වෙනවා!</span></h2>
+          <p class="slide-subtitle">අම්මලා තාත්තලා, පොඩ්ඩක් අවුරුදු 25ක් පස්සට හිතලා බලන්න...</p>
+        </div>
+
+        <div class="era-grid anim-up d1">
+          <div class="era-card era-1995">
+            <div>
+              <div style="font-size:12px;font-weight:800;letter-spacing:0.08em;color:#FF9B82;">THE FIRST WAVE · අවුරුදු 25කට කලින්</div>
+              <div class="era-year">1995</div>
+              <h3 style="font-size:20px;margin-top:6px;">🖥️ Computer + 🇬🇧 English රැල්ල</h3>
+            </div>
+            <div class="era-quote">
+              "ඕවා දැන්ම ඕනේ නෑ — ළමයා O/L ඉවර වුණාම ඉගෙන ගනී!"
+            </div>
+            <div style="font-size:14px;line-height:1.55;">
+              ✅ <strong>ඉක්මනට ඉගෙන ගත්ත අය:</strong> ලෝකේ ඉස්සරහටම ගියා.<br />
+              ❌ <strong>පස්සට දාපු අය:</strong> අදත් එක තැන හිරවෙලා!
+            </div>
+          </div>
+
+          <div class="era-vs">
+            <div class="vs-circle">10×</div>
+            <div style="font-size:12px;font-weight:800;color:#FFE08A;text-align:center;">වේගයෙන්<br />වෙනස් වේ!</div>
+          </div>
+
+          <div class="era-card era-2026">
+            <div>
+              <div style="font-size:12px;font-weight:800;letter-spacing:0.08em;color:#9FF5F2;">THE AI WAVE · අද ලෝකය</div>
+              <div class="era-year">2026</div>
+              <h3 style="font-size:20px;margin-top:6px;">🤖 Artificial Intelligence රැල්ල</h3>
+            </div>
+            <div class="era-quote">
+              අවුරුදු 25ක් ගිය Computer + English වෙනස, අද AI වලින් <strong>10 ගුණයක් වේගෙන්</strong> සිද්ධ වෙනවා!
+            </div>
+            <div style="font-size:14px;line-height:1.55;color:#E8FFFE;">
+              🚀 අදම පටන් ගන්නා දරුවා <strong>පැරණි ක්‍රමයේ හිරවෙන්නේ නැතුව</strong> අනාගතේ ලෝකේ ඉදිරියෙන්ම සිටිනවා!
+            </div>
+          </div>
+        </div>
+
+        <div class="speed-banner anim-up d2">
+          <div style="font-size:13.5px;font-weight:800;white-space:nowrap;color:#FFE08A;">⚡ AI වෙනස් වන වේගය:</div>
+          <div class="speed-bar-track"><div class="speed-bar-fill"></div></div>
+          <div style="font-size:13.5px;font-weight:900;color:#73FFF9;white-space:nowrap;">10× FASTER THAN 1995</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 5 (0:10): SOFTWARE ENGINEERS' REALITY — 5 PEOPLE → 1 AI
+         ================================================================ -->
+    <section class="slide theme-cosmic" data-slide="5">
+      <div class="slide-inner">
+        <div class="anim-up">
+          <span class="eyebrow eyebrow-purple">💼 SOFTWARE ENGINEERS ලා දකින ඇත්ත (0:10)</span>
+          <h2 class="slide-title" style="margin-top:6px;">කලින් <span style="color:#FF758F;">මිනිස්සු 5 දෙනෙක්</span> කරපු වැඩේ — අද <span class="grad-text">AI දන්න 1 කෙනෙක්!</span></h2>
+        </div>
+
+        <div class="shock-grid anim-up d1">
+          <div class="kinetic-visual">
+            <div style="font-size:12px;font-weight:800;letter-spacing:0.09em;color:#9FF5F2;text-transform:uppercase;">⚡ REAL WORKPLACE SHIFT WE SEE EVERY DAY</div>
+            <div class="five-to-one">
+              <div class="worker-cluster">
+                <div class="worker-icons">👤👤👤👤👤</div>
+                <strong style="font-size:18px;color:#FF9BB0;">මිනිස්සු 5 දෙනෙක්</strong>
+                <p style="font-size:12.5px;opacity:0.85;margin-top:4px;">දවස් ගණනක් ගිය පැරණි වැඩ ක්‍රමය</p>
+              </div>
+              <div class="laser-divider"></div>
+              <div class="ai-one-box">
+                <div class="ai-one-icon">🧑‍💻⚡</div>
+                <strong style="font-size:18px;color:#73FFF9;">AI දන්න 1 කෙනෙක්</strong>
+                <p style="font-size:12.5px;opacity:0.9;margin-top:4px;">පැය කීපයකින් ඉහළම quality එකෙන් ඉවර කරයි!</p>
+              </div>
+            </div>
+            <div style="padding:12px 16px;border-radius:16px;background:rgba(255,77,109,0.14);border:1px solid rgba(255,77,109,0.4);font-size:13.5px;font-weight:700;">
+              ⚠️ AI දන්නේ නැති ළමයා කොච්චර මහන්සි වුණත් අනාගතේදී එක තැන පල් වෙනවා.
+            </div>
+          </div>
+
+          <div class="poll-card">
+            <div>
+              <span class="eyebrow eyebrow-gold" style="margin-bottom:10px;">💬 LIVE CHAT POLL (YES / NO)</span>
+              <h3 style="font-size:19px;line-height:1.45;font-weight:800;">
+                "ඔයාගේ දරුවා තව අවුරුදු 8–10කින් රැකියාවකට යනකොට, <span style="color:#FFE08A;">AI දන්නේ නැති කෙනෙක්ට</span> හොඳ තැනකට යන්න පුළුවන් වෙයිද?"
+              </h3>
+            </div>
+
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button id="poll-timer-btn" class="btn-gold" onclick="startPollTimer()">⏱ 10s Silence Timer</button>
+              <button class="btn-primary" onclick="document.getElementById('opp-grid').classList.add('unlocked');DeckSFX.reveal();">🌟 Unlock AI Opportunities</button>
+            </div>
+
+            <div>
+              <div style="font-size:12px;font-weight:800;color:#9FF5F2;margin-bottom:8px;">🚀 හැබැයි අදම AI හරියට ඉගෙන ගන්න දරුවාට — හැම Field එකේම Unlimited Doors:</div>
+              <div id="opp-grid" class="opportunities-grid">
+                <div class="opp-pill">🩺 Doctor + AI</div>
+                <div class="opp-pill">⚙️ Engineer + AI</div>
+                <div class="opp-pill">🏢 Business + AI</div>
+                <div class="opp-pill">🎨 Designer + AI</div>
+                <div class="opp-pill">🔬 Scientist + AI</div>
+                <div class="opp-pill">🌍 Global Career</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 6 (0:13): INTERACTIVE SLIDE 3 — 2036 TWO KIDS' FUTURES
+         ================================================================ -->
+    <section class="slide theme-light" data-slide="6">
+      <div class="slide-inner">
+        <div class="slide-header-bar anim-up" style="margin-bottom:12px;">
+          <div>
+            <span class="eyebrow eyebrow-light-purple">🔮 2036 VISION · CLICK-TO-REVEAL CARDS (0:13)</span>
+            <h2 class="slide-title" style="margin-top:6px;">ළමයි දෙන්නාගේ අනාගතය — <span class="grad-text-dark">ඔයා තෝරන්නේ කොයි පාරද?</span></h2>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button class="btn-primary" onclick="document.querySelectorAll('.compare-row').forEach(r=>r.classList.add('revealed'));DeckSFX.reveal();">✨ Reveal All</button>
+            <button class="btn-ghost-dark" onclick="document.querySelectorAll('.compare-row').forEach(r=>r.classList.remove('revealed'));DeckSFX.click();">Reset</button>
+          </div>
+        </div>
+
+        <div class="compare-header-row anim-up d1">
+          <div class="col-badge topic">ක්ෂේත්‍රය</div>
+          <div class="col-badge no-ai">😟 AI නොදන්න ළමයා</div>
+          <div class="col-badge yes-ai">🦸‍♂️ AI දන්න ළමයා (AI for Kids)</div>
+        </div>
+
+        <div class="compare-rows anim-up d2">
+          <div class="compare-row">
+            <div class="compare-topic">📚 පාසල් පාඩම්</div>
+            <div class="compare-cell bad"><div class="cell-text">අමාරු පාඩමක් ආවම හිරවෙනවා, කටපාඩම් කරලා අමතක වෙනවා.</div></div>
+            <div class="compare-cell good"><div class="cell-text">සරලව තේරුම් ගන්නවා, practice quizzes හදාගෙන ඉක්මනින් revise කරනවා! ✨</div></div>
+          </div>
+
+          <div class="compare-row">
+            <div class="compare-topic">📱 Screen Time එක</div>
+            <div class="compare-cell bad"><div class="cell-text">TikTok, Games බල බලා වටිනා කාලේ නාස්ති කරනවා.</div></div>
+            <div class="compare-cell good"><div class="cell-text"><strong>තමන්ගේම games, software, websites, videos නිර්මාණය කරනවා! 🚀</strong></div></div>
+          </div>
+
+          <div class="compare-row">
+            <div class="compare-topic">🏫 පන්තියේ සහ සමාජයේ තැන</div>
+            <div class="compare-cell bad"><div class="cell-text">සාමාන්‍ය රැල්ලටම යනවා — විශේෂත්වයක් නෑ.</div></div>
+            <div class="compare-cell good"><div class="cell-text">ඉස්කෝලේ teachers ලා, යාළුවෝ අතරේ <strong>"පුදුම smart දරුවෙක්!"</strong> කියලා කැපිලා පේනවා! 🌟</div></div>
+          </div>
+
+          <div class="compare-row">
+            <div class="compare-topic">🌍 අනාගත රැකියා සහ අවස්ථා</div>
+            <div class="compare-cell bad"><div class="cell-text">"AI නිසා jobs නැති වෙයිද?" කියලා බයෙන් ඉන්නවා.</div></div>
+            <div class="compare-cell good"><div class="cell-text">ලෝකේ ඕනෙම top company එකක් හොයන AI skill එක අතේ තියාගෙන බය නැතුව ඉස්සරහට යනවා! 🏆</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 7 (0:17): THE 16–25 SECRET & ZERO-STRESS FAST-TRACK PATH
+         ================================================================ -->
+    <section class="slide theme-light" data-slide="7">
+      <div class="slide-inner">
+        <div class="slide-header-bar anim-up" style="margin-bottom:4px;">
+          <div>
+            <span class="eyebrow eyebrow-light-teal">❤️ PARENTS' HEARTFELT SECRET (0:17)</span>
+            <h2 class="slide-title" style="margin-top:6px;">වයස <span class="grad-text-dark">16 – 25 රහස</span> &amp; Zero-Stress Fast-Track Path</h2>
+          </div>
+          <button class="btn-primary" onclick="document.querySelectorAll('.ft-card').forEach(c=>c.classList.add('active'));DeckSFX.reveal();">✨ Show Full Path</button>
+        </div>
+
+        <div class="secret-hero-banner anim-up d1">
+          <div>
+            <div style="font-size:12px;font-weight:800;letter-spacing:0.08em;color:#9FF5F2;margin-bottom:4px;">WHY DO FOREIGN STUDENTS ENJOY FREEDOM YOUNG?</div>
+            <p style="font-size:15.5px;line-height:1.58;font-weight:600;">
+              පිටරට ළමයි තරුණ කාලේ නිදහසේ ජීවිතේ enjoy කරද්දී, අපේ ළමයි විභාග වලට හිරවෙලා කට්ට කන්නේ ඇයි?
+              <strong style="color:#FFE08A;">පරණ, හෙමින් යන ක්‍රමේටම පාඩම් කරන නිසා!</strong> AI එක්ක කිසිම stress එකක් නැතුව ඕනෙම ළමයෙක්ට ඉදිරියට යන්න පුළුවන්.
+            </p>
+          </div>
+          <div class="golden-ratio-box">
+            <div style="font-size:11px;font-weight:800;color:#FFE58F;letter-spacing:0.06em;">THE 16–25 GOLDEN WINDOW</div>
+            <div class="big-num">අවුරුදු 1ක් පරක්කු = අවුරුදු 5ක් නැති වුණා වගේ!</div>
+          </div>
+        </div>
+
+        <div class="fasttrack-steps anim-up d2">
+          <div class="ft-card active">
+            <span class="ft-step-num">STEP 01 · CLICK NEXT</span>
+            <h4>📘 Grade 8 + 9 Parallel</h4>
+            <p>Grade 8 ඉද්දිම stress නැතුව AI උදව්වෙන් Grade 9 syllabus එකත් සරලව go through කරනවා — Grade 9 වෙද්දී නිකන්ම Repeat!</p>
+          </div>
+          <div class="ft-card">
+            <span class="ft-step-num">STEP 02 · CLICK</span>
+            <h4>⚡ Grade 9 → O/L Ready</h4>
+            <p>Grade 9 වලදී 10 සහ 11 පාඩම් දෙකත් පීඩනයක් නැතුව ආවරණය කරලා කලින්ම O/L සූදානම් වෙන්න පුළුවන්!</p>
+          </div>
+          <div class="ft-card">
+            <span class="ft-step-num">STEP 03 · CLICK</span>
+            <h4>🎓 Early O/L &amp; A/L</h4>
+            <p>කටපාඩම් stress නැතුව විභාග කලින්ම ඉවර කරලා, විශ්වවිද්‍යාල හෝ Global Skills පාර ඉක්මනින්ම විවෘත කරගන්නවා.</p>
+          </div>
+          <div class="ft-card final">
+            <span class="ft-step-num">STEP 04 · FREEDOM 🌍</span>
+            <h4>🏆 වයස 18–19 ලෝකේ දිනන්න!</h4>
+            <p>උපතින් "මීටර්" ළමයෙක්ට විතරක් නෙවෙයි — AI එක්ක <strong>ඕනෙම ළමයෙක්ට</strong> තරුණ කාලේ සැබෑ නිදහස ලබාගන්න පුළුවන්!</p>
+          </div>
+        </div>
+
+        <div class="heart-choice-bar anim-up d3">
+          <div class="choice-pill regret">😔 තව අවුරුදු 5කින්: "අනේ මටත් ඒ කාලේ AI ඉගෙන ගන්න තිබ්බා නම්..." කියලා පසුතැවෙන්න දෙනවද?</div>
+          <div class="choice-pill peace">💚 අදම අඩිතාලම දාලා: "මගේ දරුවගේ අනාගතේ ගැන මට දැන් කිසි බයක් නෑ!" කියන සැනසීම ගන්නවද?</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 8 (0:23): INTERACTIVE SLIDE 5 — "PROMPT DOCTOR"
+         ================================================================ -->
+    <section class="slide theme-vibrant" data-slide="8">
+      <div class="slide-inner">
+        <div class="slide-header-bar anim-up" style="margin-bottom:4px;">
+          <div>
+            <span class="eyebrow eyebrow-gold">🦸‍♂️ ACT 3 · THE SUPERHERO SHIFT — DEMO 1 (0:23)</span>
+            <h2 class="slide-title" style="margin-top:6px;">Prompt Doctor — <span class="grad-text">AI Superhero Secret Code!</span></h2>
+          </div>
+          <button class="btn-gold" onclick="document.querySelectorAll('.formula-block').forEach(b=>b.classList.add('lit'));DeckSFX.reveal();Confetti.burst(55);">⚡ Reveal Magic Formula</button>
+        </div>
+
+        <div class="formula-stage anim-up d1">
+          <div class="formula-block fb-task lit">TASK<small>මොකක්ද කරන්න ඕනේ?</small></div>
+          <span class="formula-op">+</span>
+          <div class="formula-block fb-context">CONTEXT<small>කාටද? මොන style එකටද?</small></div>
+          <span class="formula-op">+</span>
+          <div class="formula-block fb-format">FORMAT<small>පේළි කීයක්ද? සිංහලෙන්ද?</small></div>
+          <span class="formula-op">=</span>
+          <div class="formula-block fb-result">⚡ SUPER PROMPT!<small>Superhero Result!</small></div>
+        </div>
+
+        <div class="prompt-lab-grid anim-up d2">
+          <div class="mode-switcher">
+            <div style="font-size:12px;font-weight:800;color:#9FF5F2;letter-spacing:0.06em;">💬 ළමයි CHAT එකේ VOTE කරන්න — කොහොමද Science පාඩම අහමුද?</div>
+            <button class="mode-btn active" data-mode="boring" onclick="setPromptMode('boring')">
+              <strong>😴 1. Boring Prompt (සාමාන්‍ය ක්‍රමය)</strong>
+              <span>"Tell me science" කියලා type කළොත් වෙන දේ...</span>
+            </button>
+            <button class="mode-btn" data-mode="cricket" onclick="setPromptMode('cricket')">
+              <strong>🏏 2. Cricket Style Super Prompt!</strong>
+              <span>Newton's Laws ක්‍රිකට් Sixer විදිහට තේරුම් ගන්න!</span>
+            </button>
+            <button class="mode-btn" data-mode="marvel" onclick="setPromptMode('marvel')">
+              <strong>🦸‍♂️ 3. Marvel Superhero Style Super Prompt!</strong>
+              <span>Photosynthesis Iron Man ගේ Arc Reactor වගේ!</span>
+            </button>
+          </div>
+
+          <div class="lab-output-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+              <strong id="lab-badge" style="font-size:15px;color:var(--purple-deep);"></strong>
+              <button class="btn-primary" style="padding:7px 14px;font-size:12px;" onclick="copyText(PROMPT_MODES[activePromptMode].prompt, 'Super Prompt Copied!')">📋 Copy Prompt</button>
+            </div>
+            <div id="lab-prompt" class="lab-prompt-strip"></div>
+            <div id="lab-answer" class="lab-answer-body"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 9 (0:27): DEMO 2 — SMART STUDY & DREAM HELPER
+         ================================================================ -->
+    <section class="slide theme-vibrant" data-slide="9">
+      <div class="slide-inner">
+        <div class="anim-up">
+          <span class="eyebrow eyebrow-teal">🌟 DEMO 2 · 24/7 PERSONAL SUPERHERO ASSISTANT (0:27)</span>
+          <h2 class="slide-title" style="margin-top:6px;">Smart Study &amp; <span class="grad-text">Dream Helper!</span></h2>
+          <p class="slide-subtitle">ඔයාගේ හීනය මොකක් වුණත් — අමාරු පාඩම් stress නැතුව සරල සිංහලෙන් තේරුම් ගන්න AI එක ළඟින්ම ඉන්නවා!</p>
+        </div>
+
+        <div class="dream-layout anim-up d1">
+          <div class="dream-art-card">
+            <img src="assets/generated/kids_superhero_shift.jpg" alt="Sri Lankan Kids with AI Holograms" />
+            <div id="dream-caption" class="dream-caption"></div>
+          </div>
+
+          <div>
+            <div style="font-size:12px;font-weight:800;color:#FFE08A;letter-spacing:0.06em;margin-bottom:8px;">👆 ළමයාගේ හීනය තෝරලා බලන්න:</div>
+            <div class="career-tabs">
+              <button class="career-btn active" data-dream="doctor" onclick="setDream('doctor')">🩺 Doctor</button>
+              <button class="career-btn" data-dream="engineer" onclick="setDream('engineer')">⚙️ Engineer</button>
+              <button class="career-btn" data-dream="pilot" onclick="setDream('pilot')">✈️ Pilot</button>
+              <button class="career-btn" data-dream="gamedev" onclick="setDream('gamedev')">🎮 Game Dev</button>
+            </div>
+            <div id="dream-features" class="helper-feature-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 10 (0:31): INTERACTIVE SLIDE 6 — VOTE & BUILD GAME LIVE!
+         ================================================================ -->
+    <section class="slide theme-vibrant" data-slide="10">
+      <div class="slide-inner">
+        <div class="slide-header-bar anim-up" style="margin-bottom:4px;">
+          <div>
+            <span class="eyebrow eyebrow-gold">🕹️ DEMO 3 · LIVE INTERACTIVE BUILDER (0:31)</span>
+            <h2 class="slide-title" style="margin-top:6px;">Vote &amp; Build <span class="grad-text">Your Own Game LIVE!</span></h2>
+            <p class="slide-subtitle">"මචං, මේ මම තනියම හදපු game එක, play කරලා බලපන්!" — Chat එකේ <strong>A, B, හෝ C</strong> Vote කරන්න!</p>
+          </div>
+          <button class="btn-ghost" onclick="votes.rocket=votes.cricket=votes.dino=0;updateVotes();DeckSFX.click();">Reset Votes</button>
+        </div>
+
+        <div class="vote-games-grid anim-up d1">
+          <!-- Game A -->
+          <div class="game-vote-card" id="game-card-rocket">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <div class="game-emoji-hero">🚀</div>
+              <span class="eyebrow eyebrow-purple">OPTION A</span>
+            </div>
+            <div>
+              <h3 style="font-size:21px;font-weight:900;">Space Rocket Game</h3>
+              <p style="font-size:13px;opacity:0.86;margin-top:4px;">AI Stars එකතු කරමින් උල්කාපාත මගහරින අභ්‍යවකාශ game එක!</p>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:800;margin-bottom:5px;">
+                <span>Live Chat Votes</span><span id="vote-count-rocket" style="color:#FFE08A;">0 votes</span>
+              </div>
+              <div class="vote-bar-wrap"><div id="vote-bar-rocket" class="vote-bar-inner"></div></div>
+            </div>
+            <div class="game-card-actions">
+              <button class="btn-ghost" style="flex:1;" onclick="addVote('rocket')">+1 Vote</button>
+              <button class="btn-gold" style="flex:1.4;" onclick="openLiveGame('rocket','🚀 Space Rocket AI Game')">▶ Play Live!</button>
+            </div>
+          </div>
+
+          <!-- Game B -->
+          <div class="game-vote-card" id="game-card-cricket">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <div class="game-emoji-hero">🏏</div>
+              <span class="eyebrow eyebrow-teal">OPTION B</span>
+            </div>
+            <div>
+              <h3 style="font-size:21px;font-weight:900;">Cricket Catch Game</h3>
+              <p style="font-size:13px;opacity:0.86;margin-top:4px;">ශ්‍රී ලංකා ක්‍රීඩාංගණයේ Red &amp; Golden Sixer බෝල අල්ලන game එක!</p>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:800;margin-bottom:5px;">
+                <span>Live Chat Votes</span><span id="vote-count-cricket" style="color:#FFE08A;">0 votes</span>
+              </div>
+              <div class="vote-bar-wrap"><div id="vote-bar-cricket" class="vote-bar-inner"></div></div>
+            </div>
+            <div class="game-card-actions">
+              <button class="btn-ghost" style="flex:1;" onclick="addVote('cricket')">+1 Vote</button>
+              <button class="btn-gold" style="flex:1.4;" onclick="openLiveGame('cricket','🏏 Sri Lanka Cricket Catch Game')">▶ Play Live!</button>
+            </div>
+          </div>
+
+          <!-- Game C -->
+          <div class="game-vote-card" id="game-card-dino">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <div class="game-emoji-hero">🦖</div>
+              <span class="eyebrow eyebrow-gold">OPTION C</span>
+            </div>
+            <div>
+              <h3 style="font-size:21px;font-weight:900;">Dinosaur Jump Game</h3>
+              <p style="font-size:13px;opacity:0.86;margin-top:4px;">Neon Cyber Cacti උඩින් පැන පැන high-score ගහන T-Rex game එක!</p>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:800;margin-bottom:5px;">
+                <span>Live Chat Votes</span><span id="vote-count-dino" style="color:#FFE08A;">0 votes</span>
+              </div>
+              <div class="vote-bar-wrap"><div id="vote-bar-dino" class="vote-bar-inner"></div></div>
+            </div>
+            <div class="game-card-actions">
+              <button class="btn-ghost" style="flex:1;" onclick="addVote('dino')">+1 Vote</button>
+              <button class="btn-gold" style="flex:1.4;" onclick="openLiveGame('dino','🦖 Dinosaur AI Jump Game')">▶ Play Live!</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="anim-up d2" style="text-align:center;padding:12px 18px;border-radius:18px;background:rgba(255,255,255,0.09);border:1.5px solid rgba(255,183,3,0.45);font-size:15px;font-weight:800;">
+          🦸‍♂️ තමන්ගෙම Games, Websites, Mini Software හදලා පන්තියේ Highlight වෙන්න ආස ළමයි දැන්ම Chat එකේ <span style="color:#FFE08A;">🦸‍♂️ YES</span> දාන්න!
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 11 (0:35): COMPLETE ROADMAP & AGE GROUPS (Light Brand UI)
+         ================================================================ -->
+    <section class="slide theme-light" data-slide="11">
+      <div class="slide-inner">
+        <div class="anim-up">
+          <span class="eyebrow eyebrow-light-purple">🗺️ ACT 4 · THE SAFE, ZERO-STRESS PATH (0:35)</span>
+          <h2 class="slide-title" style="margin-top:6px;">The Complete Roadmap &amp; <span class="grad-text-dark">Age-Grouped Tracks</span></h2>
+          <p class="slide-subtitle" style="color:var(--ink-muted);">වයසට ගැළපෙන ලෙස වෙන් කරපු කණ්ඩායම් 2ක් — Stress නැතුව පියවරෙන් පියවර!</p>
+        </div>
+
+        <div class="groups-duo anim-up d1">
+          <div class="group-card teal">
+            <img src="assets/brand/book-grade-6-7.jpg" alt="Grade 6-7 Teal Activity Book" />
+            <div>
+              <span class="eyebrow eyebrow-light-teal" style="margin-bottom:8px;">TEAL EDITION · GRADES 6 &amp; 7</span>
+              <h3 style="font-size:21px;font-weight:900;color:var(--ink);">Foundation AI Builders</h3>
+              <p style="font-size:13.5px;color:var(--ink-muted);margin-top:6px;line-height:1.55;">
+                බින්දුවේ ඉඳන් ආසාවෙන් පටන් ගන්නා 6–7 ශ්‍රේණි දරුවන් සඳහා — සරල සිංහල + English Printed A4 Activity Book එකත් එක්ක!
+              </p>
+            </div>
+          </div>
+
+          <div class="group-card purple">
+            <img src="assets/brand/book-grade-8-9.jpg" alt="Grade 8-9 Purple Activity Book" />
+            <div>
+              <span class="eyebrow eyebrow-light-purple" style="margin-bottom:8px;">PURPLE EDITION · GRADES 8 &amp; 9</span>
+              <h3 style="font-size:21px;font-weight:900;color:var(--ink);">Applied AI Thinkers</h3>
+              <p style="font-size:13.5px;color:var(--ink-muted);margin-top:6px;line-height:1.55;">
+                8–9 ශ්‍රේණි දරුවන්ට Smart Study, Projects, Games, Websites &amp; Fast-Track thinking ගොඩනගන Purple Activity Book track එක!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="roadmap-flow anim-up d2">
+          <div class="road-node active" onclick="selectRoadStep(0)">
+            <div class="road-num">STEP 01</div><div class="road-emoji">🚀</div><div class="road-title">AI Basics<br /><small>(Prompt Pro)</small></div>
+          </div>
+          <div class="road-node" onclick="selectRoadStep(1)">
+            <div class="road-num">STEP 02</div><div class="road-emoji">🎨</div><div class="road-title">Content<br />Generation</div>
+          </div>
+          <div class="road-node" onclick="selectRoadStep(2)">
+            <div class="road-num">STEP 03</div><div class="road-emoji">🎮</div><div class="road-title">Build Own<br />Games</div>
+          </div>
+          <div class="road-node" onclick="selectRoadStep(3)">
+            <div class="road-num">STEP 04</div><div class="road-emoji">🌐</div><div class="road-title">Create<br />Websites</div>
+          </div>
+          <div class="road-node" onclick="selectRoadStep(4)">
+            <div class="road-num">STEP 05</div><div class="road-emoji">⚙️</div><div class="road-title">Smart<br />Automation</div>
+          </div>
+          <div class="road-node" onclick="selectRoadStep(5)">
+            <div class="road-num">STEP 06</div><div class="road-emoji">🏆</div><div class="road-title">Prompt Eng.<br />Level</div>
+          </div>
+        </div>
+
+        <div id="road-detail" class="anim-up d3" style="margin-top:12px;padding:12px 18px;border-radius:16px;background:var(--lavender-soft);border:1.5px solid rgba(140,82,255,0.3);font-size:13.5px;font-weight:700;color:var(--ink);"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 12 (0:38): 5 MONTHLY DELIVERABLES + 100% PARENT SAFETY
+         ================================================================ -->
+    <section class="slide theme-light" data-slide="12">
+      <div class="slide-inner">
+        <div class="anim-up">
+          <span class="eyebrow eyebrow-light-teal">📦 WHAT YOUR CHILD RECEIVES EVERY MONTH (0:38)</span>
+          <h2 class="slide-title" style="margin-top:6px;">හැම මාසෙම ලැබෙන දේවල් + <span class="grad-text-dark">දෙමව්පියන්ට 100% සැනසීම!</span></h2>
+        </div>
+
+        <div class="perks-bento anim-up d1">
+          <div class="perk-card">
+            <div class="perk-icon" style="background:var(--lavender-soft);">🎥</div>
+            <h4>මාසෙට පැය 8ක Live Classes</h4>
+            <p>සතියකට එක දවසක්, පැය 2ක් — Deshan &amp; Theekshana එක්ක English + සිංහල දෙකෙන්ම සජීවීව!</p>
+          </div>
+          <div class="perk-card">
+            <div class="perk-icon" style="background:var(--mint-soft);">📘</div>
+            <h4>නොමිලේ ගෙදරටම Printed A4 Book</h4>
+            <p>හැම මාසෙම ගෙදරටම Courier කරන Bilingual Activity Book එක — ළමයි අතින් ලියලා activities කරනවා!</p>
+          </div>
+          <div class="perk-card">
+            <div class="perk-icon" style="background:var(--peach-soft);">💻</div>
+            <h4>LMS Portal (aiforkids.lk)</h4>
+            <p>Class Recordings, Homework, Assessments — මමයි Theekshana යි දෙන්නම <strong>Personally check කරලා</strong> feedback දෙනවා!</p>
+          </div>
+          <div class="perk-card">
+            <div class="perk-icon" style="background:var(--butter-soft);">🏅</div>
+            <h4>Free AI Tools + Term Certificates</h4>
+            <p>පන්තියට ඕනේ AI tools access නොමිලේ + හැම වාරයකම නිල Term Certificate එකක්!</p>
+          </div>
+        </div>
+
+        <div class="safety-shield-banner anim-up d2">
+          <div class="shield-emblem">🛡️</div>
+          <div>
+            <div style="font-size:12px;font-weight:900;letter-spacing:0.08em;color:#73FFF9;">100% PARENT SAFETY PROMISE — Google වලට වඩා AI ආරක්ෂිත ඇයි?</div>
+            <p style="font-size:14.5px;line-height:1.55;margin-top:5px;">
+              AI platforms වලින්ම තද <strong>safety restrictions</strong> දාලා තියෙන නිසා වැරදි දේවල් search කරන්නවත් create කරන්නවත් බෑ.
+              ඊටත් වඩා — ළමයට AI වල නියම ප්‍රයෝජනයයි ගැම්මයි දැනුණම, <strong>internet එකෙන් useless වැඩ කරන්න කවදාවත් යන්නේ නෑ!</strong>
+            </p>
+            <div class="safety-pills">
+              <span class="safety-pill">🔒 Built-in Safety Filters</span>
+              <span class="safety-pill">👨‍👩‍👧 Parent-Guided Account Rules</span>
+              <span class="safety-pill">✅ Deshan &amp; Theekshana Full Accountability</span>
+            </div>
+          </div>
+          <img src="assets/brand/book-grade-6-7.jpg" alt="Printed Book" style="height:108px;border-radius:12px;border:2px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,0.4);" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 13 (0:43): THE HERO BADGE — MYSTERY BOX REVEAL!
+         ================================================================ -->
+    <section class="slide theme-spotlight" data-slide="13">
+      <div class="slide-inner">
+        <div class="mystery-stage">
+          <span class="eyebrow eyebrow-gold anim-up">🎁 THE MOMENT EVERY KID WAITED FOR (0:43)</span>
+          <h2 class="slide-title anim-up d1">The <span class="grad-text">Mystery Surprise</span> Reveal!</h2>
+
+          <!-- Closed Mystery Box -->
+          <div id="mystery-closed" style="display:flex;flex-direction:column;align-items:center;gap:16px;" class="anim-up d2">
+            <button class="mystery-box-btn" onclick="unlockMysteryBox()">
+              <div class="gift-emoji">🎁</div>
+              <span>3... 2... 1... CLICK!</span>
+            </button>
+            <p style="font-size:15px;color:#FFE58F;font-weight:700;">ළමයි ඔක්කොම 3... 2... 1... කියලා ගණන් කරන්න — අපි Box එක අරිමු!</p>
+          </div>
+
+          <!-- Revealed Branded Wristband -->
+          <div id="mystery-opened" class="wristband-reveal-panel">
+            <div class="wristband-img-frame">
+              <img src="assets/generated/hero_wristband_3d.jpg" alt="AI For Kids Branded Superhero Wristband" />
+            </div>
+            <div style="display:flex;flex-direction:column;gap:12px;">
+              <span class="eyebrow eyebrow-teal">⚡ FREE WITH MONTH 1 ACTIVITY BOOK</span>
+              <h3 style="font-size:28px;font-weight:900;line-height:1.2;">Branded <span class="grad-text">AI Superhero</span> Wristband!</h3>
+              <p style="font-size:15px;line-height:1.6;color:#E8E1FF;">
+                අලුත් batch එකට join වෙන හැම ළමයෙකුටම පළවෙනි Activity Book එකත් එක්ක අපේම <strong>Branded AI Wristband එකක් නොමිලේ ගෙදරටම එවනවා!</strong>
+              </p>
+              <div style="padding:12px 16px;border-radius:16px;background:rgba(255,183,3,0.16);border:1.5px solid var(--gold);font-size:14.5px;font-weight:800;color:#FFE58F;">
+                🏫 "මෙයා AI දන්න ළමයෙක්!" — යාළුවෝ, ගුරුවරු හැමෝම ඉස්සරහා Superhero කෙනෙක් වගේ Highlight වෙන්න!
+              </div>
+              <div style="display:flex;gap:10px;align-items:center;">
+                <span style="font-size:14px;font-weight:800;color:#73FFF9;">💬 ළමයි Chat එකේ "මටත් ඕනේ!" දාන්න!</span>
+                <button class="btn-ghost" style="padding:6px 12px;font-size:11px;margin-left:auto;" onclick="resetMysteryBox()">↺ Replay</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 14 (0:46): VALUE STACK, MATH & SEMINAR-ONLY OFFER
+         ================================================================ -->
+    <section class="slide theme-cosmic" data-slide="14">
+      <div class="slide-inner">
+        <div class="anim-up">
+          <span class="eyebrow eyebrow-gold">💎 ACT 5 · ZERO-REGRET INVESTMENT (0:46)</span>
+          <h2 class="slide-title" style="margin-top:6px;">මේ හැමදේම එකට — <span class="grad-text">Value Stack &amp; Special Offer!</span></h2>
+        </div>
+
+        <div class="value-grid anim-up d1">
+          <div class="value-stack-list">
+            <div class="value-row">
+              <div class="v-left"><span>🎥</span> Software Engineers ලා 2කගෙන් මාසෙට පැය 8ක Live Classes</div>
+              <span class="v-tag">EN + සිංහල</span>
+            </div>
+            <div class="value-row">
+              <div class="v-left"><span>📘</span> හැම මාසෙම ගෙදරටම Courier කරන Printed A4 Activity Book</div>
+              <span class="v-tag">FREE DELIVERY</span>
+            </div>
+            <div class="value-row">
+              <div class="v-left"><span>💻</span> Recordings + Personal Checking තියෙන LMS Portal Account</div>
+              <span class="v-tag">aiforkids.lk</span>
+            </div>
+            <div class="value-row">
+              <div class="v-left"><span>⚡</span> Homework, Quizzes &amp; Free Guided AI Tool Access</div>
+              <span class="v-tag">INCLUDED</span>
+            </div>
+            <div class="value-row">
+              <div class="v-left"><span>🏅</span> Term Certificates + Month 1 Branded AI Superhero Wristband</div>
+              <span class="v-tag">FREE GIFT 🎁</span>
+            </div>
+            <div style="padding:12px 16px;border-radius:16px;background:rgba(56,180,178,0.16);border:1px solid rgba(56,180,178,0.45);font-size:13.5px;font-weight:700;color:#B4FFF9;">
+              📅 <strong>Batch Start:</strong> ජනවාරි 6 · රෑ 7:30 – 9:30 &nbsp;|&nbsp; ⚠️ Personally check කරන නිසා සීමිත ආසන පමණයි!
+            </div>
+          </div>
+
+          <div class="price-card">
+            <div>
+              <div style="font-size:12px;font-weight:800;letter-spacing:0.07em;color:var(--purple-deep);">MONTHLY PROGRAM FEE</div>
+              <div class="price-normal" style="margin-top:4px;">
+                <span id="normal-price-num" class="price-big">රු. 2,500/-</span>
+                <span style="font-size:15px;font-weight:700;color:var(--ink-muted);">/ මාසයකට</span>
+              </div>
+            </div>
+
+            <div class="price-math-chip">
+              🧮 පැය 8ට රු. 2,500යි = <strong>පැයකට රු. 312ක් විතරයි!</strong><br />
+              <span style="font-weight:600;font-size:12.5px;">(ගෙදරටම එවන Printed A4 පොතත් ඒක ඇතුළෙමයි — දවසක කෑම වේලක ගාණ!)</span>
+            </div>
+
+            <div id="seminar-offer-box" class="seminar-offer-box" onclick="unlockSeminarOffer()">
+              <div style="font-size:13px;font-weight:900;color:#FFE08A;">🎁 අද SEMINAR එකට ආපු අයට විතරයි!</div>
+              <div style="font-size:20px;font-weight:900;margin:6px 0;">👆 Click to Unlock Special Offer!</div>
+              <div style="font-size:12px;opacity:0.85;">Limited-Time Bonus for Tonight's Attendees</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 15 (0:51): 3-STEP LIVE REGISTRATION + LIVE WELCOME WALL
+         ================================================================ -->
+    <section class="slide theme-light" data-slide="15">
+      <div class="slide-inner">
+        <div class="anim-up">
+          <span class="eyebrow eyebrow-light-purple">🚀 LIVE REGISTRATION · JAN 6 BATCH (0:51)</span>
+          <h2 class="slide-title" style="margin-top:6px;">දැන්ම <span class="grad-text-dark">Seat එක Reserve</span> කරගන්න (පියවර 3යි!)</h2>
+        </div>
+
+        <div class="reg-grid anim-up d1">
+          <div class="reg-steps">
+            <div class="reg-step-card">
+              <div class="reg-num">1</div>
+              <div>
+                <h4>Link එකට යන්න හෝ WhatsApp කරන්න</h4>
+                <p><strong>aiforkids.lk</strong> වෙබ් අඩවියට යන්න — නැත්නම් <strong>+94 76 141 6114</strong> අංකයට <strong>"JOIN"</strong> කියලා WhatsApp message එකක් දාන්න.</p>
+              </div>
+            </div>
+            <div class="reg-step-card">
+              <div class="reg-num">2</div>
+              <div>
+                <h4>Bank Transfer + Slip Upload</h4>
+                <p>අද රෑ 11:59ට කලින් <strong>රු. 2,000/-</strong> (රු. 500 Discount!) Bank Transfer කරලා, slip එක LMS Portal එකේ upload කළ ගමන් Seat එක Confirm!</p>
+              </div>
+            </div>
+            <div class="reg-step-card">
+              <div class="reg-num">3</div>
+              <div>
+                <h4>Book + Wristband ගෙදරටම! 🎁</h4>
+                <p>ජනවාරි 6 පළවෙනි පන්තියට කලින් පළමු <strong>Printed A4 Activity Book</strong> එකයි <strong>Branded AI Wristband</strong> එකයි ගෙදරටම එවන්න ලිපිනය ගන්නවා!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reg-action-panel">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+              <div>
+                <div style="font-size:11px;font-weight:800;color:#9FF5F2;letter-spacing:0.08em;">OFFICIAL WEBSITE</div>
+                <div style="font-size:26px;font-weight:900;color:#FFE08A;">aiforkids.lk</div>
+              </div>
+              <button class="btn-gold" style="padding:8px 14px;font-size:12px;" onclick="copyText('https://aiforkids.lk','aiforkids.lk Copied!')">📋 Copy Link</button>
+            </div>
+
+            <div class="wa-banner">
+              <div>
+                <div style="font-size:11px;font-weight:800;opacity:0.9;">WHATSAPP "JOIN" NOW</div>
+                <div style="font-size:22px;font-weight:900;">+94 76 141 6114</div>
+              </div>
+              <button class="btn-ghost" style="padding:7px 12px;font-size:12px;" onclick="copyText('+94 76 141 6114','WhatsApp Number Copied!')">📋 Copy</button>
+            </div>
+
+            <div class="welcome-wall">
+              <div style="font-size:12px;font-weight:800;color:#FFE08A;margin-bottom:6px;">🎉 LIVE WELCOME WALL — Chat එකේ 'JOINING' දාන ළමයින්ව Welcome කරමු!</div>
+              <div style="display:flex;gap:8px;">
+                <input id="welcome-name-input" class="fancy-input" style="padding:8px 12px;font-size:13px;" placeholder="Type joining student name..." />
+                <button class="btn-primary" style="padding:8px 14px;font-size:12.5px;white-space:nowrap;" onclick="addWelcomeStudent()">+ Welcome</button>
+              </div>
+              <div id="welcome-badges" class="welcome-badges"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SLIDE 16 (0:55 – 1:00): FAQ 3D FLIP CARDS & GRAND FINAL CLOSE
+         ================================================================ -->
+    <section class="slide theme-cosmic" data-slide="16">
+      <div class="slide-inner">
+        <div class="slide-header-bar anim-up" style="margin-bottom:6px;">
+          <div>
+            <span class="eyebrow eyebrow-teal">💬 ACT 6 · FAST Q&amp;A &amp; FINAL CLOSE (0:55 – 1:00)</span>
+            <h2 class="slide-title" style="margin-top:6px;">දෙමව්පියන් අහන <span class="grad-text">ප්‍රධාන ප්‍රශ්න 4</span> (Click to Flip!)</h2>
+          </div>
+          <button class="btn-gold" onclick="document.querySelectorAll('.flip-card').forEach(c=>c.classList.add('flipped'));DeckSFX.reveal();">✨ Flip All Answers</button>
+        </div>
+
+        <div class="faq-grid anim-up d1">
+          <div class="flip-card">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <span class="eyebrow eyebrow-purple">FAQ 01 · CLICK TO FLIP</span>
+                <h3 style="font-size:19px;font-weight:800;">🗣️ "දරුවට English ටිකක් අමාරුයි — ප්‍රශ්නයක් වෙයිද?"</h3>
+              </div>
+              <div class="flip-face flip-back">
+                <strong style="color:var(--purple-deep);font-size:13px;">✅ 100% BILINGUAL SUPPORT</strong>
+                <p style="font-size:14.5px;font-weight:700;line-height:1.5;">කිසිම බයක් වෙන්න එපා! අපි සිංහලෙනුත් English වලිනුත් දෙකෙන්ම උගන්වනවා. Printed Activity Book එකෙත් හැම පාඩමක්ම භාෂා දෙකෙන්ම තියෙනවා!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <span class="eyebrow eyebrow-teal">FAQ 02 · CLICK TO FLIP</span>
+                <h3 style="font-size:19px;font-weight:800;">🎥 "දවසක් class එක miss වුණොත් මොකද වෙන්නේ?"</h3>
+              </div>
+              <div class="flip-face flip-back">
+                <strong style="color:var(--teal-deep);font-size:13px;">✅ RECORDINGS ON LMS PORTAL</strong>
+                <p style="font-size:14.5px;font-weight:700;line-height:1.5;">හැම class එකකම සම්පූර්ණ recording එක <strong>aiforkids.lk</strong> LMS portal එකට upload කරනවා — ඕනෙම වෙලාවක ආපහු බලන්න පුළුවන්!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <span class="eyebrow eyebrow-gold">FAQ 03 · CLICK TO FLIP</span>
+                <h3 style="font-size:19px;font-weight:800;">📚 "පාසල් වැඩවලට බාධාවක් හෝ stress එකක් වෙයිද?"</h3>
+              </div>
+              <div class="flip-face flip-back">
+                <strong style="color:var(--purple-deep);font-size:13px;">✅ ZERO STRESS — MORE FREE TIME</strong>
+                <p style="font-size:14.5px;font-weight:700;line-height:1.5;">කොහෙත්ම නෑ — සතියකට එක දවසයි (පැය 2යි). ඇත්තටම මේකෙන් ළමයාගේ stress අඩු වෙලා පාසල් පාඩම් තවත් ඉක්මනින් ආසාවෙන් ඉවර කරගන්නවා!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <span class="eyebrow eyebrow-purple">FAQ 04 · CLICK TO FLIP</span>
+                <h3 style="font-size:19px;font-weight:800;">📱 "Laptop එකක්ම ඕනෙද, Phone / Tablet ඇතිද?"</h3>
+              </div>
+              <div class="flip-face flip-back">
+                <strong style="color:var(--teal-deep);font-size:13px;">✅ ANY DEVICE WORKS!</strong>
+                <p style="font-size:14.5px;font-weight:700;line-height:1.5;"><strong>Phone, Tablet, හෝ Laptop ඕනෙම එකක් සම්පූර්ණයෙන්ම ඇති!</strong> විශේෂ expensive computer එකක් අවශ්‍ය නැහැ — දැනට ගෙදර තියෙන device එකෙන්ම පටන් ගන්න පුළුවන්!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="finale-strip anim-up d2">
+          <img src="assets/brand/teachers-duo.jpg" alt="Deshan & Theekshana" />
+          <div>
+            <div style="font-size:14.5px;font-weight:800;color:#FFE08A;">
+              "ලෝකේ වෙනස් වෙනකන් බලන් ඉන්න අය හැමදාම පස්සෙන් — අදම පියවර තියන අය තමයි අනාගතේ දිනන්නේ!"
+            </div>
+            <div style="font-size:13.5px;margin-top:4px;color:#E8E1FF;">
+              📅 <strong>ජනවාරි 6 රෑ 7:30ට</strong> පළවෙනි පන්තියෙන් අපේ අලුත් AI Superheroes ලා හැමෝම හම්බවෙමු! • <strong>aiforkids.lk</strong> • <strong>+94 76 141 6114</strong>
+            </div>
+          </div>
+          <button class="btn-gold" onclick="Confetti.burst(200);DeckSFX.fanfare();">🎉 Celebrate!</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bottom Floating Navigation Dock -->
+  <nav class="deck-dock">
+    <button id="btn-prev" class="dock-nav-btn" title="Previous Slide (←)">‹</button>
+    <div id="dock-progress" class="dock-progress"></div>
+    <span id="dock-counter" class="dock-counter">1 / 17</span>
+    <button id="btn-next" class="dock-nav-btn" title="Next Slide (→)">›</button>
+  </nav>
+
+  <!-- Presenter Script Teleprompter Drawer (Toggle with 'N') -->
+  <aside id="notes-drawer" class="notes-drawer">
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <strong id="notes-title" style="font-size:15px;color:#FFE08A;">Presenter Script</strong>
+      <button class="chrome-btn" style="width:28px;height:28px;font-size:13px;" onclick="document.getElementById('notes-drawer').classList.remove('open');document.getElementById('btn-notes').classList.remove('active');">✕</button>
+    </div>
+    <div id="notes-meta" class="notes-meta"></div>
+    <div id="notes-body" class="notes-body"></div>
+  </aside>
+
+  <!-- Slide Overview Grid Modal (Toggle with 'G') -->
+  <div id="grid-modal" class="grid-modal">
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <h3 style="font-size:22px;font-weight:900;">🎬 All 17 Seminar Slides — Click to Jump</h3>
+      <button class="btn-ghost" onclick="document.getElementById('grid-modal').classList.remove('open')">✕ Close (Esc)</button>
+    </div>
+    <div id="overview-grid" class="overview-grid"></div>
+  </div>
+
+  <!-- Live Playable Mini-Game Modal (Slide 10) -->
+  <div id="game-modal" class="game-modal">
+    <div class="game-modal-box">
+      <div class="game-modal-top">
+        <div>
+          <h3 id="game-modal-title" style="font-size:20px;font-weight:900;color:#FFE08A;">Live Game</h3>
+          <div id="game-live-help" style="font-size:12.5px;color:#9FF5F2;margin-top:2px;"></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span id="game-live-score" class="timer-pill" style="padding:5px 14px;font-size:14px;">SCORE: 0</span>
+          <button id="game-modal-copy" class="btn-ghost" style="padding:7px 12px;font-size:12px;">📋 Copy AI Prompt</button>
+          <button class="btn-gold" style="padding:7px 14px;font-size:12px;" onclick="closeLiveGame()">✕ Close</button>
+        </div>
+      </div>
+      <canvas id="live-game-canvas"></canvas>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast"></div>
+
+  <script src="games.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
